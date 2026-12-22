@@ -14,7 +14,7 @@ jobs:
     uses: ResenhaCorp/.github/.github/workflows/terraform.yml@main
 
   sonar:
-    name: SonarQube
+    name: Sonar
     needs: terraform
     uses: ResenhaCorp/.github/.github/workflows/sonar.yml@main
     secrets: inherit
